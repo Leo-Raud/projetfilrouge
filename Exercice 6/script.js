@@ -154,8 +154,8 @@ console.log("Nombre de produits :", productNames.length);
 //       - formatter prix (avec une fonction créée plus tôt dans nos exercices)
 //       - afficher dans la console la phrase : "Produit : Nom — Prix : XX,XX €"
 function afficherProduitsConsole() {
-    productNames.forEach(element => {
-        console.log("le produit est : ", productNames["element"]);
+    productNames, productPricesHT.forEach(element => {
+        console.log("le produit est : ", productNames);
     });
     productPricesHT.forEach(price => {
         let priceproduct = formatPrice(calculatePriceTTC(price));
@@ -163,7 +163,12 @@ function afficherProduitsConsole() {
     });
 }
 
+productNames.forEach(produit, index => {
 
+    console.log("mes produit " + produit);
+
+
+});
 
 
 // - appeler la fonction
