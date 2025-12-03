@@ -72,15 +72,42 @@ let featuredProductPriceHT = 22.99;
 let featuredProductDescription = "voici un super pull avec un renard brodé";
 let featuredProductImage = "https://solly-creaandco.fr/wp-content/uploads/2024/10/Citrouille-1-800x1067.png";
 // - Récupérer la section HTML où afficher le produit
-const card = document.getElementById("products-list");
+const card = document.getElementById("product-list");
 //   (indice : utilisez une méthode du DOM qui sélectionne un élément par son id)
 
 // - Définir une fonction (createFeaturedProductCard()) qui :
 //     • crée un conteneur pour la carte
-//       (indice : il existe une méthode du DOM pour créer un élément HTML)
-function createFeaturedProductCard(params) {
+function createFeaturedProductCard() {
 
+    const image = document.createElement("img");
+    image.src = featuredProductImage;
+    image.classList.add("product-image");
+
+    let H3 = document.createElement("h3");
+    H3.textContent = featuredProductName;
+    H3.classList.add("product-title");
+
+    let price = formatPrice(calculatePriceTTC(featuredProductPriceHT));
+    let priceitem = document.createElement("p");
+    priceitem.textContent = price;
+    priceitem.classList.add("product-price");
+
+
+    let descriptionitem = document.createElement("p");
+    descriptionitem.textContent = featuredProductDescription;
+    descriptionitem.classList.add("product-description");
+
+    card.appendChild(image);
+    card.appendChild(H3);
+    card.appendChild(priceitem);
+    card.appendChild(descriptionitem);
+    card.classList.add("product-card");
+
+    return card;
 }
+console.log(createFeaturedProductCard());
+
+//       (indice : il existe une méthode du DOM pour créer un élément HTML)
 //     • crée une image :
 //         - lui donner la source de l'image
 //       (indice : pensez aux propriétés des balises <img>)
