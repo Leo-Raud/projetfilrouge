@@ -212,7 +212,10 @@ function productcard(produit) {
     button.textContent = "Ajouter au panier";
     button.classList.add("btn-add");
 
-    button.addEventListener("click", addToCart(produit));
+    button.addEventListener("click", function () {
+        addToCart(produit);
+        updateCartDisplay();
+    })
 
     card.appendChild(image);
     card.appendChild(H3);
@@ -301,7 +304,7 @@ function addToCart(produit) {
 
     let prixArticle = calculatePriceTTC(produit.priceHT);
     cartTotal = cartTotal + prixArticle;
-    cartItemCount = cartItemCount + 1;
+    cartItemCount++;
 }
 
 displayProductsInPage();
