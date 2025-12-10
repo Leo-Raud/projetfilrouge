@@ -175,6 +175,13 @@ let liste_article = [
         description: "voici un super pull pour vous tenir chaud en hiver",
         imageUrl: "https://solly-creaandco.fr/wp-content/uploads/2024/10/Citrouille-1-800x1067.png",
     },
+    {
+        id: 4,
+        Nom: "Veste",
+        priceHT: 38.5,
+        description: "voici une super veste pour vous tenir chaud en hiver",
+        imageUrl: "https://solly-creaandco.fr/wp-content/uploads/2024/10/Citrouille-1-800x1067.png",
+    },
 ]
 // - Récupérer la zone du DOM où tous les produits doivent être affichés
 // don't forget this step !!!
